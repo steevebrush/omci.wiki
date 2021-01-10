@@ -1,7 +1,7 @@
 # G-010S-A wiki
 
 * [Access](Access) :
-  * telnet
+  * [telnet](Access#telnet)
   * ssh
   * web
 
