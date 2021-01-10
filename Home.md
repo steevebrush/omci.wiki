@@ -1,6 +1,6 @@
 # G-010A-S wiki
 
-* Access :
+* [Access](Home):
   * telnet
   * ssh
   * web
