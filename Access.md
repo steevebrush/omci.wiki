@@ -14,3 +14,5 @@ default password : SUGAR2A041
 open your bowser to 192.168.1.10
 default login : adminadmin
 default password : ALC#FGU
+
+![Web interface](https://github.com/steevebrush/omci/raw/main/wikiimages/webUI.png)
