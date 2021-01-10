@@ -6,8 +6,6 @@ The default ip is 192.168.1.10
 
 ![Telnet access](https://github.com/steevebrush/omci/raw/main/wikiimages/telnet.png)
 
-#ssh
-
 ## ssh
 
 `$ ssh ONTUSER@192.168.1.10`
