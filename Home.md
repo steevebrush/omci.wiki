@@ -1,13 +1,13 @@
 # G-010A-S wiki
 
-* Accès :
+* Access :
   * telnet
   * ssh
   * web
 
-* A faire en premier
-  * sauvegardes
-  * variables
-    * environement
+* First time
+  * Backup firmwares
+  * Backup variables
+    * environment
     * uci
     * ritool
