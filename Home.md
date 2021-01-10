@@ -1,6 +1,13 @@
 # G-010A-S wiki
 
-* accès :
+* Accès :
   * telnet
   * ssh
   * web
+
+* A faire en premier
+  * sauvegardes
+  * variables
+    * environement
+    * uci
+    * ritool
