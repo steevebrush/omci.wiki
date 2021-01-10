@@ -2,8 +2,8 @@
 
 * [Access](Access) :
   * [telnet](Access#telnet)
-  * ssh
-  * web
+  * [ssh](Access#ssh)
+  * [web interface](Access#web-interface)
 
 * First time
   * Backup firmwares
