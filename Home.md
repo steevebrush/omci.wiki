@@ -1,4 +1,4 @@
-# G-010A-S wiki
+# G-010S-A wiki
 
 * [Access](Access) :
   * telnet
